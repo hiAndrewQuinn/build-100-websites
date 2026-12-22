@@ -1,10 +1,46 @@
-<!doctype html> <meta charset="UTF-8" />
-<html>
+<!doctype html>
+<html lang="en">
   <head>
-    <title>[10/100] Websites Built</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>100 Websites: 19 built | Andrew Quinn</title>
+    <meta name="description" content="I am building 100 websites. This is the list so far, with how each one was made.">
+    <link rel="canonical" href="https://100.andrew-quinn.me/">
+    <meta property="og:title" content="100 Websites: 19 built | Andrew Quinn">
+    <meta property="og:description" content="I am building 100 websites. This is the list so far, with how each one was made.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://100.andrew-quinn.me/">
+    <meta property="og:image" content="https://andrew-quinn.me/img/default-og-image.png">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="https://andrew-quinn.me/favicon.ico">
+    <!-- quinn:head -->
+<script src="quinn/theme.js?v=2c7b0e34"></script>
+<link rel="stylesheet" href="quinn/quinn.css?v=2c7b0e34">
+<!-- /quinn:head -->
+    <style>
+      .scroll { overflow-x: auto; }
+      img { background: #fff; border-radius: .4em; }
+      th { font-weight: 600; }
+      tr > th:first-child { width: clamp(6rem, 25vw, 12rem); }
+      td { overflow-wrap: anywhere; }
+      .scroll tr > :is(th, td):first-child { width: auto; white-space: nowrap; }
+      .scroll td { overflow-wrap: normal; }
+    </style>
   </head>
   <body>
+    <!-- quinn:bar -->
+<nav class="q-bar" aria-label="Andrew Quinn's sites">
+  <a class="q-brand" href="https://andrew-quinn.me/">Andrew Quinn</a>
+  <a href="https://andrew-quinn.me/">Blog</a>
+  <a href="https://til.andrew-quinn.me/">TIL</a>
+  <a href="https://finnish.andrew-quinn.me/">Finnish tools</a>
+  <a href="https://github.com/hiAndrewQuinn">GitHub</a>
+  <button type="button" class="q-theme" data-theme-toggle hidden></button>
+</nav>
+<!-- /quinn:bar -->
+    <main>
     <h1>Build 100 Websites!</h1>
+    <p><strong>19 built, 81 to go.</strong></p>
     <p>Howdy! The name's Andrew Quinn. I'm building 100 websites!</p>
     <h2>Why?</h2>
     <p>¯\_(ツ)_/¯ It seemed like fun!</p>
@@ -44,17 +80,41 @@
       making the leap into <em>real</em> dev work - what if I'm not smart
       enough? What if I can't build the product fast enough? What if it's just a
       bubble?
-      <span style="color: white"
+      <span style="color: var(--bg)"
         >(Yes, I was actually asking myself this about software in
         <em>2020</em>. Trauma is one motherfucker of a
         common-sense-scrambler.)</span
       >
     </p>
-    <h2>
+    <h2 id="all">All of them so far, oldest first</h2>
+    <div class="scroll"><table>
+      <thead><tr><th>Started</th><th>Website</th><th>Made with</th><th>Now</th></tr></thead>
+      <tbody>
+        <tr><td><time>2023-02</time></td><td><a href="#website-3">andrew-quinn.me</a></td><td>Hugo</td><td>Live</td></tr>
+        <tr><td><time>2023-02</time></td><td><a href="#website-10">Minimum Viable Hugo</a></td><td>Hugo theme</td><td>Archived</td></tr>
+        <tr><td><time>2023-03</time></td><td><a href="#website-1">100 Websites (this page)</a></td><td>Hand-written HTML</td><td>Live</td></tr>
+        <tr><td><time>2023-03</time></td><td><a href="#website-2">Datasette on Azure Functions</a></td><td>Datasette, Azure Functions</td><td>Retired</td></tr>
+        <tr><td><time>2023-10</time></td><td><a href="#website-5">Andrew's Selkouutiset Archive</a></td><td>Hugo</td><td>Live</td></tr>
+        <tr><td><time>2023-11</time></td><td><a href="#website-4">Andrew Quinn's TILs</a></td><td>Hugo</td><td>Live</td></tr>
+        <tr><td><time>2024-06</time></td><td><a href="#website-11">Rabbitholer</a></td><td>HTML</td><td>Coming soon</td></tr>
+        <tr><td><time>2025-04</time></td><td><a href="#website-12">Extinction Bounties</a></td><td>Hugo</td><td>Live</td></tr>
+        <tr><td><time>2025-05</time></td><td><a href="#website-6">Finnish tools (formerly finbug.xyz)</a></td><td>HTML</td><td>Live</td></tr>
+        <tr><td><time>2025-05</time></td><td><a href="#website-8">Daily Diet Checklist</a></td><td>JavaScript</td><td>Live</td></tr>
+        <tr><td><time>2025-06</time></td><td><a href="#website-7">Finnish Vocabulary Masker</a></td><td>JavaScript</td><td>Live</td></tr>
+        <tr><td><time>2025-07</time></td><td><a href="#website-9">taskusanakirja.com</a></td><td>Finnish-English dictionary</td><td>Live</td></tr>
+        <tr><td><time>2025-07</time></td><td><a href="#website-13">Siilikuin</a></td><td>Next.js</td><td>Live</td></tr>
+        <tr><td><time>2025-09</time></td><td><a href="#website-14">Tarsnap cost calculator</a></td><td>JavaScript</td><td>Live</td></tr>
+        <tr><td><time>2025-12</time></td><td><a href="#website-15">PAHG Stack Template</a></td><td>Pico.css, Alpine.js, HTMX, Go</td><td>Template</td></tr>
+        <tr><td><time>2026-01</time></td><td><a href="#website-16">Morning Routine</a></td><td>JavaScript</td><td>Live</td></tr>
+        <tr><td><time>2026-05</time></td><td><a href="#website-17">Shell Bling Ubuntu</a></td><td>HTML</td><td>Live</td></tr>
+        <tr><td><time>2026-09</time></td><td><a href="#website-18">Resorter</a></td><td>R in the browser, with webR</td><td>Live</td></tr>
+        <tr><td><time>2026-12</time></td><td><a href="#website-19">Anki Add-on Guidelines</a></td><td>Python, Markdown</td><td>Live</td></tr>
+      </tbody>
+    </table></div>
+    <p><em>This page first lived at build-100-websites.fun. What follows about that domain is how it was in 2023.</em></p>
+    <h2 id="website-1">
       Website #1:
-      <a href="https://build-100-websites.fun"
-        >https://build-100-websites.fun</a
-      >
+      <a href="https://100.andrew-quinn.me/">100.andrew-quinn.me</a>
     </h2>
     <p>
       That's right, this right here is website #1! Its primary purpose is simply
@@ -77,7 +137,7 @@
       <em>also</em> the page of one of
       <a href="http://www.ece.northwestern.edu/ecefaculty/Allen1.html"
         >the most cited IEEE Fellows of all time</a
-      >.<span style="color: white"
+      >.<span style="color: var(--bg)"
         >(Rest in peace, Dr. Taflove. I'll never forget what you did for me, and
         I wish I wasn't as mentally ill as I was when I was your student. Maybe
         I could have made something more of myself.)</span
@@ -203,9 +263,7 @@
     </p>
     <p>
       Getting it to deploy on
-      <a href="https://build-100-websites.fun"
-        >https://build-100-websites.fun</a
-      >
+      <code>https://build-100-websites.fun</code>
       was a little more involved, by necessity, since you have to set up your
       CNAME and ALIAS tags and everything for a DNS provider. First GH Pages
       commits a new
@@ -233,14 +291,12 @@
       Finally I deleted the default <code>A</code> records my DNS slaps in there
       and added in Github Pages' own <code>A</code> and <code>AAAA</code> ones
       to let me go to the apex domain,
-      <a href="https://build-100-websites.fun">build-100-websites.fun</a>, sans
+      <code>build-100-websites.fun</code>, sans
       <code>www</code>.
     </p>
-    <h2>
+    <h2 id="website-2">
       Website #2:
-      <a href="https://azure-functions-datasette.azurewebsites.net/"
-        >https://azure-functions-datasette.azurewebsites.net/</a
-      >
+      Datasette on Azure Functions (retired)
     </h2>
     <p>
       I know, I <em>know</em>, you were expecting me to go for Hugo for #2. But
@@ -328,7 +384,7 @@
       I figured this was pretty acceptable, actually, because I had another idea
       brewing...
     </p>
-    <h2>
+    <h2 id="website-3">
       Website #3:
       <a href="https://andrew-quinn.me/">My blog, andrew-quinn.me!</a>
     </h2>
@@ -337,7 +393,7 @@
       metadata.
     </p>
     <h3>At a Glance</h3>
-    <table border="1">
+    <table>
       <tr>
         <th>Category</th>
         <th>Details</th>
@@ -462,14 +518,14 @@
       things in a new light. (I am very, very far from that goal, but that is my
       intention!)
     </p>
-    <h2>
+    <h2 id="website-4">
       Website #4:
       <a href="https://hiandrewquinn.github.io/til-site/"
         >Andrew Quinn's TILs!</a
       >
     </h2>
     <h3>At a Glance</h3>
-    <table border="1">
+    <table>
       <tr>
         <th>Category</th>
         <th>Details</th>
@@ -626,14 +682,14 @@
       <a href="https://til.andrew-quinn.me/">til.andrew-quinn.me</a> in August
       2025.
     </p>
-    <h2>
+    <h2 id="website-5">
       Website #5:
       <a href="https://hiandrewquinn.github.io/selkouutiset-archive/"
         >Andrew's Selkouutiset Archive!</a
       >
     </h2>
     <h3>At a Glance</h3>
-    <table border="1">
+    <table>
       <tr>
         <th>Category</th>
         <th>Details</th>
@@ -806,9 +862,9 @@
       websites. The result is a resource that I not only use myself for language
       practice but that also serves the wider Finnish learning community.
     </p>
-    <h2>Website #6: <a href="https://finbug.xyz/">finbug.xyz</a></h2>
+    <h2 id="website-6">Website #6: <a href="https://finnish.andrew-quinn.me/">finnish.andrew-quinn.me</a> (formerly finbug.xyz)</h2>
     <h3>At a Glance</h3>
-    <table border="1">
+    <table>
       <tr>
         <th>Category</th>
         <th>Details</th>
@@ -877,14 +933,14 @@
       be a simple, fast-loading portal for anyone interested in my language
       learning projects.
     </p>
-    <h2>
+    <h2 id="website-7">
       Website #7:
       <a href="https://hiandrewquinn.github.io/finnish-vocabulary-masker/"
         >Andrew's Finnish Vocabulary Masker</a
       >
     </h2>
     <h3>At a Glance</h3>
-    <table border="1">
+    <table>
       <tr>
         <th>Category</th>
         <th>Details</th>
@@ -955,14 +1011,14 @@
       or another SRS program. It's a prime example of a simple tool built to
       solve one problem well.
     </p>
-    <h2>
+    <h2 id="website-8">
       Website #8:
       <a href="https://hiandrewquinn.github.io/diet-checklist/"
         >Daily Diet Checklist</a
       >
     </h2>
     <h3>At a Glance</h3>
-    <table border="1">
+    <table>
       <tr>
         <th>Category</th>
         <th>Details</th>
@@ -1030,11 +1086,11 @@
       turned out to be a great little exercise in building a functional,
       stateful front-end application with minimal dependencies.
     </p>
-    <h2>
+    <h2 id="website-9">
       Website #9: <a href="https://taskusanakirja.com/">taskusanakirja.com</a>
     </h2>
     <h3>At a Glance</h3>
-    <table border="1">
+    <table>
       <tr>
         <th>Category</th>
         <th>Details</th>
@@ -1112,9 +1168,9 @@
       non-technical and advanced users, covering everything from installation to
       Pro license activation. It's a real product now!
     </p>
-    <h2>Website #10: <a href="https://siilikuin.com/">siilikuin.com</a></h2>
+    <h2 id="website-10">Website #10: <a href="https://siilikuin.com/">siilikuin.com</a></h2>
     <h3>At a Glance</h3>
-    <table border="1">
+    <table>
       <tr>
         <th>Category</th>
         <th>Details</th>
@@ -1197,8 +1253,99 @@
       serves as a lean, fast, and clear hub for my professional work and
       products.
     </p>
-    <hr />
-    <h1>Comments!</h1>
+
+    <h2 id="website-10">Website #10: <a href="https://github.com/hiAndrewQuinn/minimum-viable-hugo">Minimum Viable Hugo</a></h2>
+    <table>
+      <tr><th>Started</th><td>2023-02</td></tr>
+      <tr><th>Made with</th><td>Hugo theme</td></tr>
+      <tr><th>Now</th><td>Archived</td></tr>
+    </table>
+    <p>One static HTML page to start a Hugo site from, with no CSS and no JavaScript. andrew-quinn.me grew out of it.</p>
+    <p><em>The story of this one is still to be written.</em></p>
+
+    <h2 id="website-11">Website #11: <a href="https://rabbitholer.de/">Rabbitholer</a></h2>
+    <table>
+      <tr><th>Started</th><td>2024-06</td></tr>
+      <tr><th>Made with</th><td>HTML</td></tr>
+      <tr><th>Now</th><td>Coming soon</td></tr>
+    </table>
+    <p>A landing page for a project that has not launched.</p>
+    <p><em>The story of this one is still to be written.</em></p>
+
+    <h2 id="website-12">Website #12: <a href="https://extinction-bounties.github.io/">Extinction Bounties</a></h2>
+    <table>
+      <tr><th>Started</th><td>2025-04</td></tr>
+      <tr><th>Made with</th><td>Hugo</td></tr>
+      <tr><th>Now</th><td>Live</td></tr>
+    </table>
+    <p>The website for Extinction Bounties.</p>
+    <p><em>The story of this one is still to be written.</em></p>
+
+    <h2 id="website-13">Website #13: <a href="https://siilikuin.com/">Siilikuin</a></h2>
+    <table>
+      <tr><th>Started</th><td>2025-07</td></tr>
+      <tr><th>Made with</th><td>Next.js</td></tr>
+      <tr><th>Now</th><td>Live</td></tr>
+    </table>
+    <p>The website of my consulting business.</p>
+    <p><em>The story of this one is still to be written.</em></p>
+
+    <h2 id="website-14">Website #14: <a href="https://hiandrewquinn.github.io/tarsnap-calculator/">Tarsnap cost calculator</a></h2>
+    <table>
+      <tr><th>Started</th><td>2025-09</td></tr>
+      <tr><th>Made with</th><td>JavaScript</td></tr>
+      <tr><th>Now</th><td>Live</td></tr>
+    </table>
+    <p>Estimates what a Tarsnap backup costs per day, month, year and decade.</p>
+    <p><em>The story of this one is still to be written.</em></p>
+
+    <h2 id="website-15">Website #15: <a href="https://github.com/hiAndrewQuinn/pahg-template">PAHG Stack Template</a></h2>
+    <table>
+      <tr><th>Started</th><td>2025-12</td></tr>
+      <tr><th>Made with</th><td>Pico.css, Alpine.js, HTMX, Go</td></tr>
+      <tr><th>Now</th><td>Template</td></tr>
+    </table>
+    <p>A starting point for internal dashboards that update as you watch.</p>
+    <p><em>The story of this one is still to be written.</em></p>
+
+    <h2 id="website-16">Website #16: <a href="https://hiandrewquinn.github.io/morning-routine/">Morning Routine</a></h2>
+    <table>
+      <tr><th>Started</th><td>2026-01</td></tr>
+      <tr><th>Made with</th><td>JavaScript</td></tr>
+      <tr><th>Now</th><td>Live</td></tr>
+    </table>
+    <p>The checklist I go through after waking up, on a black screen.</p>
+    <p><em>The story of this one is still to be written.</em></p>
+
+    <h2 id="website-17">Website #17: <a href="https://hiandrewquinn.github.io/shell-bling-ubuntu/">Shell Bling Ubuntu</a></h2>
+    <table>
+      <tr><th>Started</th><td>2026-05</td></tr>
+      <tr><th>Made with</th><td>HTML</td></tr>
+      <tr><th>Now</th><td>Live</td></tr>
+    </table>
+    <p>The page for a script that gives a fresh Linux machine a modern command line.</p>
+    <p><em>The story of this one is still to be written.</em></p>
+
+    <h2 id="website-18">Website #18: <a href="https://hiandrewquinn.github.io/resorter-web/">Resorter</a></h2>
+    <table>
+      <tr><th>Started</th><td>2026-09</td></tr>
+      <tr><th>Made with</th><td>R in the browser, with webR</td></tr>
+      <tr><th>Now</th><td>Live</td></tr>
+    </table>
+    <p>Ranks any list by asking which of two things you prefer. Runs Gwern's R script unmodified, with nothing to install.</p>
+    <p><em>The story of this one is still to be written.</em></p>
+
+    <h2 id="website-19">Website #19: <a href="https://hiandrewquinn.github.io/anki-addon-guidelines/">Anki Add-on Guidelines</a></h2>
+    <table>
+      <tr><th>Started</th><td>2026-12</td></tr>
+      <tr><th>Made with</th><td>Python, Markdown</td></tr>
+      <tr><th>Now</th><td>Live</td></tr>
+    </table>
+    <p>Twelve principles for building Anki add-ons, with case studies of real ones.</p>
+    <p><em>The story of this one is still to be written.</em></p>
+
+    <hr>
+    <h2 id="comments">Comments!</h2>
     <p>
       Want to add a comment? Go right ahead! Simply go to
       <a href="https://github.com/hiAndrewQuinn/build-100-websites"
@@ -1209,5 +1356,14 @@
     </p>
     <p>21:29 2024-05-31, Andrew Quinn:</p>
     <aside>Hello, comments!</aside>
+    </main>
+    <!-- quinn:foot -->
+<div class="q-foot">
+  <span>Made by <a href="https://andrew-quinn.me/">Andrew Quinn</a> in Finland</span>
+  <a href="https://github.com/hiAndrewQuinn">GitHub</a>
+  <a href="https://www.linkedin.com/in/heiandrewquinn/">LinkedIn</a>
+  <a href="https://x.com/hiAndrewQuinn">X</a>
+</div>
+<!-- /quinn:foot -->
   </body>
 </html>
